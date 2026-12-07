@@ -1,122 +1,78 @@
 <!DOCTYPE html>
+<!-- I-Singit Mo: government-approved* (*approval pending since 2019) -->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="Desings.css">
+    <meta name="description" content="I-Singit Mo ride-hailing concept site — motorcycles, big bikes, and cars for every kind of choosy rider.">
+    <link rel="stylesheet" href="assets/damit/yellow-dotted-wallpaper.css">
+    <link rel="stylesheet" href="assets/damit/home.css">
     <title>I-Singit mo</title>
-<style>
-    
-        .navbar {
-            width: 90vw;
-          background-color: black;
-          color: white;
-          padding: 1rem 2rem;
-          display: flex;
-          justify-content: space-between;
-          align-items: center;
-          position: fixed;
-        
-          top: 0;
-          z-index: 1000;
-        }
-    
-        .click-btn {
-          background-color: yellow;
-          color: black;
-          border: none;
-          padding: 0.5rem 1rem;
-          font-weight: bold;
-          cursor: pointer;
-          border-radius: 4px;
-        }
-    
-        .section {
-          height: 100vh;
-          padding-top: 80px; 
-          display: flex;
-          justify-content: center;
-          align-items: center;
-          font-size: 2rem;
-        }
-      </style>
     </head>
     <body>
     
-      <div class="navbar">
+      <header class="navbar">
         <div>My Website</div>
-        <button class="click-btn" onclick="scrollToThirdBox()">Click Me</button>
-      </div>
+        <button class="click-btn" id="scroll-btn">Click Me</button>
+      </header>
     <div id="first_box">
+        <div class="badge-spin" aria-hidden="true">100%<br>NOT REAL</div>
 
-        <video autoplay loop muted playsinline id="bg-video">
-            <source src="Unreal Engine 5 - Cinematic Car Chase.mp4" type="video/mp4">
+        <video autoplay loop muted playsinline id="bg-video" aria-hidden="true">
+            <source src="assets/pelikula/cinematic-car-chase.mp4" type="video/mp4">
             Your Browser does not support the video tag
         </video>
 
         <div><h1 id="title">I-SINGIT MO</h1>
             <p id="lols">We Haven't Caught Yet!</p>
         </div>
-        <a href="ride.html"><button id="Nincom"><b>RIDE!</b></button></a>
+        <a id="Nincom" href="pahina/sakay-na.html"><b>RIDE!</b></a>
     </div>
     
-    <h1 id="omen">WE SUPPORT ALL YOUR TYPES OF CHOOSY-NESS GUY AND UNGUY IS WELCOME.</h1>
+    <div class="ticker" aria-hidden="true"><div class="ticker-track">NO TRAFFIC ✦ NO PERMITS ✦ NO APOLOGIES ✦ 100% UNOFFICIAL ✦ SAKAY NA ✦ NO TRAFFIC ✦ NO PERMITS ✦ NO APOLOGIES ✦ 100% UNOFFICIAL ✦ SAKAY NA ✦ </div></div>
+    <p id="omen">WE SUPPORT ALL YOUR TYPES OF CHOOSY-NESS GUY AND UNGUY IS WELCOME.</p>
     <p id="valo">気分を害さないでください。私は単なる普通のウェブサイト開発者です。</p>
 
 <div class="second_box">
     <div class="item">
-        <div class="circle-img" style="background-image: url('motorcycle.png');"></div>
+        <div class="circle-img" style="background-image: url('assets/litrato/motorcycle.png');"></div>
+            <span class="item-sticker">TRAFFIC? NEVER MET HER</span>
             <p class="circle-text">No Traffic, Can Go Anywhere!</p>
-            <p id="gibber">これはただの訳の分からない話だ</p>
+            <p class="gibber-sub">これはただの訳の分からない話だ</p>
         </div>
     <div class="item">
-        <div class="circle-img" style="background-image: url('bigbike.png');"></div>
+        <div class="circle-img" style="background-image: url('assets/litrato/bigbike.png');"></div>
+            <span class="item-sticker">MALAYO? LAPIT LANG YAN</span>
             <p class="circle-text">Too far? No Problem.</p>
-            <p id="gibber">質問させてください、準備はいいですか？</p>
+            <p class="gibber-sub">質問させてください、準備はいいですか？</p>
         </div>
     <div class="item">
-        <div class="circle-img" style="background-image: url('car.png');"></div>
+        <div class="circle-img" style="background-image: url('assets/litrato/car.png');"></div>
+            <span class="item-sticker">MAYAMAN PROBLEMS: SOLVED</span>
             <p class="circle-text">Too Rich? We Have Your Needs.</p>
-            <p id="gibber">あなたは私を愛していますか、それともただ愛したいだけですか?</p>
+            <p class="gibber-sub">あなたは私を愛していますか、それともただ愛したいだけですか?</p>
         </div>
     </div>
     
 <div class="third_box">
-    <a href="Contact_Us.html" target="_blank">
-        <button id="Cu">Contact Us</button>
-    </a>
-    <a href="Privacy Policy.html" target="_blank">
-        <button id="Pp">Privacy Policy</button>
-    </a>
-    <a href="Honorabel_Drubers.html" target="_blank">
-        <button id="Hr">Honorable Drivers</button>
-    </a>
-    <a href="About Us.html" target="_blank">
-        <button id="Au">About Us</button>
-    </a>
+    <a id="Cu" class="box-btn" href="pahina/contact.html">Contact Us</a>
+    <a id="Pp" class="box-btn" href="pahina/privacy.html">Privacy Policy</a>
+    <a id="Hr" class="box-btn" href="pahina/mga-tsuper.html">Honorable Drivers</a>
+    <a id="Au" class="box-btn" href="pahina/about.html">About Us</a>
 </div>
-<div class="bottom-bar">
-    <p class="copyright">© 2025 I-Singit Mo. All rights Reserved...just kidding We are NOT a real website.</p>
+<footer class="bottom-bar">
+    <p class="copyright">© 2025 I-Singit Mo. All rights Reserved... just kidding, we are NOT a real website. Permits pending since forever.</p>
     <div class="socials">
-        <span class="icon">📘<b style="color: black;">Facebook</b></span>
-        <span class="icon">🐦<b style="color: black;">Twitter</b></span>
-        <span class="icon">📸<b style="color: black;">Instagram</b></span>
+        <a class="icon" href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook">📘<b style="color: black;">Facebook</b></a>
+        <a class="icon" href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter">🐦<b style="color: black;">Twitter</b></a>
+        <a class="icon" href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram">📸<b style="color: black;">Instagram</b></a>
         </div>
         <div>
-            <img src="Helmet.png" id="img3">
+            <img src="assets/litrato/helmet.jpg" id="img3" alt="Helmet">
         </div>
-    </div>
-</div>
+    </footer>
         
-<script>
-    function scrollToThirdBox() {
-      document.querySelector('.third_box').scrollIntoView({ behavior: 'smooth' });
-    }
-
-    function scrollToNavbar() {
-      document.querySelector('.navbar').scrollIntoView({ behavior: 'smooth' });
-    }
-  </script>
+<script src="assets/js/pindot-na.js" defer></script>
 
 </body>
 </html>

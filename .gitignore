@@ -1,0 +1,6 @@
+# Editor / OS cruft
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
+__pycache__/

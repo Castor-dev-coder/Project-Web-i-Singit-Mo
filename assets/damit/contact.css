@@ -1,0 +1,110 @@
+/* Contact page (extracted from the page's former inline <style>).
+   Body ground recipe comes from base.css. */
+body {
+    margin: 0;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.contact-container {
+    background-color: black;
+    color: #3B3C37;
+    padding: 40px;
+    border-radius: 12px;
+    max-width: 600px;
+    width: 100%;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    background-image: radial-gradient(white 1px, transparent 0);
+    background-size: 40px 40px;
+    background-position: -19px -19px;
+}
+
+.contact-container h1 {
+    margin-top: 0;
+    color: #FFF01F;
+    font-size: 32px;
+}
+
+label {
+    display: block;
+    margin-top: 20px;
+    font-weight: bold;
+    color: #FFF01F;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+button {
+    margin-top: 20px;
+    background-color: #FFF01F;
+    color: black;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #d4a300;
+}
+
+@media (max-width: 600px) {
+    .contact-container {
+        padding: 20px;
+    }
+
+    .contact-container h1 {
+        font-size: 24px;
+    }
+}
+
+.contact-note {
+    margin-top: 16px;
+    color: #FFF01F;
+    font-size: 14px;
+    text-align: center;
+}
+
+.contact-container {
+    position: relative;
+}
+
+.contact-container .stamp {
+    top: -16px;
+    right: 16px;
+    transform: rotate(4deg);
+}
+
+.contact-container h1 {
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+input:focus, textarea:focus {
+    outline: 3px solid #FFF01F;
+    outline-offset: 1px;
+}
+
+button:hover {
+    animation: contact-shake 0.4s ease-in-out infinite;
+}
+
+@keyframes contact-shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-3px); }
+    75% { transform: translateX(3px); }
+}
+
+input, textarea { box-sizing: border-box; }
