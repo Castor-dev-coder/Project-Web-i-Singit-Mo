@@ -1,9 +1,4 @@
 body {
-    font-family: "Microsoft YaHei", "Arial", "Helvetica", sans-serif;
-    background-color: #FFF01F;
-    background-image: radial-gradient(black 1px, transparent 0);
-    background-size: 40px 40px;
-    background-position: -19px -19px;
     line-height: 2;
 }
 
@@ -24,6 +19,7 @@ p, h1{
 }
 
 .title_of_course {
+    position: relative;
     border: 3px solid black;
     height: 120px;
     width: auto;
@@ -70,5 +66,38 @@ p, h1{
 }
 
 #reunion:hover {
-    background-color: #d4bf1a; /
+    background-color: #d4bf1a;
+}
+.title_of_course .stamp {
+    top: 12px;
+    right: 20px;
+    transform: rotate(5deg);
+}
+
+#id_of_An_ID mark {
+    background: #FFF01F;
+    color: #000;
+    padding: 0 6px;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .title_of_course {
+        font-size: clamp(34px, 10vw, 60px);
+        height: auto;
+        min-height: 88px;
+    }
+    .title_of_course .stamp {
+        top: auto;
+        bottom: 8px;
+        right: 8px;
+        font-size: 10px;
+        padding: 4px 6px;
+    }
+    #img {
+        width: 64px;
+        height: 64px;
+        margin-top: 10px;
+        margin-left: 10px;
+    }
 }

@@ -1,0 +1,45 @@
+body {
+
+    background-color: black ;
+}
+
+#Lols {
+    padding: 5%;
+    width: auto;
+    height: auto;
+    background-color: #FFF01F;
+    background-image: radial-gradient(black 1px, transparent 0);
+    background-size: 40px 40px;
+    background-position: -19px -19px;
+}
+
+#title {
+    font-size: clamp(44px, 13vw, 120px);
+    text-align: center;
+}
+#Lols { position: relative; }
+
+#Lols .stamp {
+    top: 16px;
+    right: 20px;
+    transform: rotate(5deg);
+}
+
+#Lols h2 {
+    background: #000;
+    color: #FFF01F;
+    font-size: 32px;
+    padding: 12px 16px;
+    margin: 36px 0 16px;
+}
+
+#Lols b {
+    background: #000;
+    color: #FFF01F;
+    padding: 2px 8px;
+}
+
+#Lols hr {
+    border: none;
+    border-top: 4px dashed #000;
+}
